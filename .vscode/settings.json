@@ -1,0 +1,8 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^pwd && node -v && npm -v && yarn -v$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
